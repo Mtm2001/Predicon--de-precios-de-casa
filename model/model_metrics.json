@@ -1,0 +1,18 @@
+{
+  "r2": 0.7756433164710084,
+  "rmse": 0.5422167577867202,
+  "mae": 0.37165044848436773,
+  "samples": 20640,
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "trained_at": "2025-12-08T15:59:55.923425Z",
+  "model": "GradientBoostingRegressor + StandardScaler"
+}
